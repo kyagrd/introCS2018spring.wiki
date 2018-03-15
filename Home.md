@@ -1,7 +1,7 @@
 # 한남대학교 컴퓨터개론 (2, 3분반) 과목 홈페이지
 
  * [안기영](http://kyagrd.github.io/) (컴퓨터공학과 조교수)
-     * 이메일: kyagrd@gmail.com
+     * 이메일: kya@hnu.kr
      * 연구실: 09-07-03 (아직 office hour는 미정)
  * 이윤선 (컴퓨터공학과 석사과정 장학조교)
      * 이메일: yoon7829@gmail.com
